@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>최광순 — 웹 명함</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/subsets/Paperlogy-dynamic-subset.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-noise" aria-hidden="true"></div>
+    <div class="orb orb-a" aria-hidden="true"></div>
+    <div class="orb orb-b" aria-hidden="true"></div>
+
+    <main class="wrap">
+      <article class="card" id="card">
+        <div class="card-inner">
+          <header class="card-head">
+            <div class="avatar">
+              <img
+                class="avatar-photo"
+                src="profile.png"
+                alt="최광순 프로필 사진"
+                width="118"
+                height="148"
+                decoding="async"
+              />
+            </div>
+            <div class="head-text">
+              <h1 class="name">최광순</h1>
+              <p class="label">Cloud Architect</p>
+            </div>
+          </header>
+
+          <p class="tagline">
+            안전하고 확장 가능한 클라우드 설계로 서비스의 미래를 함께 그립니다.
+          </p>
+
+          <ul class="card-actions">
+            <li>
+              <button
+                type="button"
+                class="btn-card"
+                data-copy="kschoi728@daum.net"
+                title="클릭하여 이메일 주소 복사"
+              >
+                <span class="btn-card__icon" aria-hidden="true">📧</span>
+                <span class="btn-card__text">kschoi728@daum.net</span>
+              </button>
+            </li>
+            <li>
+              <a class="btn-card" href="tel:01032291977" title="전화 걸기">
+                <span class="btn-card__icon" aria-hidden="true">📞</span>
+                <span class="btn-card__text">010-3229-1977</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="btn-card"
+                href="https://kschoi728.tistory.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="티스토리 블로그 열기"
+              >
+                <span class="btn-card__icon" aria-hidden="true">📝</span>
+                <span class="btn-card__text">블로그 — Ssoon (티스토리)</span>
+              </a>
+            </li>
+          </ul>
+
+          <footer class="card-foot">
+            <span class="hint" id="toast" role="status" aria-live="polite"></span>
+          </footer>
+        </div>
+      </article>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
